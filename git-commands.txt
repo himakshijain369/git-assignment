@@ -1,0 +1,47 @@
+git --version
+Displays the version of Git installed in the system.
+
+git config --global user.name/user.email
+Configures the user settings of username and email in Git account.
+
+git config --global init.defaultbranch main
+Initializes and configures the default branch as main.
+
+git init
+Initializes a new Git repository in the project folder.
+
+git status
+Displays the current state of the repository, including the current branch, commits and tracked and untracked files.
+
+git add .
+Stages changes in new and modified files for the next commit. The . specifies that all new changes must be staged.
+
+git commit -m "message"
+Creates a commit with a message describing the changes made as provided by the user.
+
+git log
+Displays a commit history including their ids, the relevant HEAD, author, date and time and the commit message.
+
+git branch
+Displays the current active branch.
+
+git branch feature
+Creates a new branch named 'feature'.
+
+git switch feature/main
+Switches from the main branch to the feature branch or vice versa.
+
+git merge feature
+Merges the feature branch into the main branch.
+
+git reset --soft HEAD~1
+Undoes the last commit while keeping the previous changes staged. Unlike the reset --hard, it does not completely delete the repository.
+
+git remote add origin <repository-link>
+Connects the local repository in the system to a remote GitHub repository.
+
+git remote -v
+Displays the current state of the configured remote repository links.
+
+git push -u origin main
+Pushes the local repository to GitHub.
